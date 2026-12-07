@@ -4,14 +4,6 @@ A full-stack collaborative kanban board with live presence tracking, editing ind
 
 ---
 
-## Demo
-
-> Two users collaborating in real time — card moves, edits, and presence updates appear instantly across all connected sessions.
-
-*(Add demo GIF here)*
-
----
-
 ## Features
 
 ### Core
@@ -398,15 +390,6 @@ docker-compose up --build -d
 - **No rate limiting** — WebSocket messages are not rate-limited per user
 - **JWT secret** — hardcoded default in config; should be injected via environment variable in production
 - **No mobile responsiveness** — desktop-first design; responsive layout would require CSS media queries
-
----
-
-## Resume Bullets
-
-- "Built a real-time collaborative kanban workspace using SvelteKit and FastAPI WebSockets, supporting 15+ concurrent users with ~25ms synchronization latency"
-- "Engineered WebSocket-based state synchronization protocol with live presence tracking, editing indicators, and optimistic updates, achieving 100% board consistency across concurrent sessions"
-- "Implemented Figma-style editing indicators and real-time activity feeds using a custom WebSocket message protocol with 14 event types"
-- "Deployed full-stack application with Docker on AWS EC2 (t3), serving a PostgreSQL-backed workspace with JWT authentication and persistent real-time collaboration"
 
 ---
 
